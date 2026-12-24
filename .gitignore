@@ -5,3 +5,12 @@ Review/
 # Python
 __pycache__/
 *.pyc
+
+# Local working files
+.claude/
+.codex/
+.gemini/
+AGENTS*.md
+CLAUDE*.md
+CODEX*.md
+GEMINI*.md
